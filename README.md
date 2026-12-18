@@ -1,6 +1,6 @@
 <!-- Professional Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=38B2AC&height=220&section=header&text=Saif%20ur%20Rehman%20(Sam)&fontSize=50&desc=Software%20Engineer%20%7C%20Co-founder%20@%20Zarvix%20Digital&descAlignY=70&descAlign=50&fontColor=ffffff" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=38B2AC&height=220&section=header&text=Saif%20ur%20Rehman%20(Sam)&fontSize=50&desc=Software%20Engineer%20%7C%20Founder%20@%20Zarvix%20Digital&descAlignY=70&descAlign=50&fontColor=ffffff" alt="Banner" />
 </div>
 
 <h1 align="center">
