@@ -60,7 +60,7 @@
 
 | Role | Company | Duration |
 | :--- | :--- | :--- |
-| **Co-founder & Partner** | **Zarvix Digital** | Present |
+| **Founder & Partner** | **Zarvix Digital** | Present |
 | **Account Executive** | **Nexhive LLP** | Oct 2025 – May 2026 |
 | **Remote Intern** | **Looplink** | Sep 2022 – Oct 2023 |
 
